@@ -32,7 +32,7 @@
 
 ```typescript
 const saahil = {
-    title: "B.Tech CSE (Cybersecurity) Student @ Presidency University, Bengaluru",
+    title: "B.Tech CSE (Cybersecurity) @ Presidency University",
     graduating: 2027,
     stack: [
         "Python", "Java", "C", "C++", "SQL", "HTML", "CSS", "JavaScript", "React.js",
@@ -41,7 +41,7 @@ const saahil = {
     ],
     projects: [
         "AI Network Intrusion Detection System",
-        "ARGUS — Context-Aware Insider Threat Detection (in progress)"
+        "ARGUS — Insider Threat Detection (in progress)"
     ],
     experience: "Cybersecurity Intern @ ZEN Data (Jun–Jul 2025)",
     certifications: [
@@ -49,8 +49,8 @@ const saahil = {
         "LearnTube Cybersecurity Essentials"
     ],
     achievement: "Second Runner-Up, CYBER DEBUG @ Cyber Storm 2026",
-    status: "Open to cybersecurity internships and entry-level roles · Bengaluru or Remote",
-    openTo: ["Cybersecurity Intern", "SOC Analyst", "VAPT Intern", "Information Security Analyst"]
+    status: "Open to internships & entry-level roles · Bengaluru / Remote",
+    openTo: ["Cybersecurity Intern", "SOC Analyst", "VAPT Intern"]
 };
 ```
 
@@ -112,12 +112,14 @@ const saahil = {
   <img src="https://skillicons.dev/icons?i=linux,kali,vscode,raspberrypi,bash,docker,git,github" alt="Tools" />
 </a>
 <br><br>
+<div align="center">
 <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite" />
 <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark" />
 <img src="https://img.shields.io/badge/Nmap-0E83CD?style=for-the-badge&logo=nmap&logoColor=white" alt="Nmap" />
 <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white" alt="Metasploit" />
 <img src="https://img.shields.io/badge/OpenVAS-4B8BBE?style=for-the-badge" alt="OpenVAS" />
 <img src="https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco Packet Tracer" />
+</div>
 
 ---
 
@@ -137,7 +139,7 @@ const saahil = {
 <br />
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SaahilManjunath&theme=react-dark&hide_border=true&area=true&custom_title=Contribution%20Activity" alt="Activity Graph" />
+  <img src="https://ghchart.rshah.org/0e7490/SaahilManjunath" alt="Activity Graph" />
 </div>
 
 ---
