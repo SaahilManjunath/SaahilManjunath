@@ -132,11 +132,6 @@ const saahil = {
   <img src="https://streak-stats.demolab.com/?user=SaahilManjunath&theme=nord&border=7dd3fc&stroke=7dd3fc&ring=7dd3fc&fire=7dd3fc" alt="GitHub Streak" />
 </div>
 
-<br />
-
-<div align="center">
-  <img src="https://ghchart.rshah.org/0e7490/SaahilManjunath" alt="Activity Graph" />
-</div>
 
 ---
 
