@@ -35,9 +35,11 @@ const saahil = {
     title: "B.Tech CSE (Cybersecurity) @ Presidency University",
     graduating: 2027,
     stack: [
-        "Python", "Java", "C", "C++", "SQL", "HTML", "CSS", "JavaScript", "React.js",
-        "Linux (Kali)", "Nmap", "Burp Suite", "Wireshark",
-        "Metasploit", "OpenVAS", "Cisco Packet Tracer"
+        "Python", "Java", "C", "C++", "SQL",
+        "HTML", "CSS", "JavaScript", "React.js",
+        "Linux (Kali)", "Nmap", "Burp Suite",
+        "Wireshark", "Metasploit", "OpenVAS",
+        "Cisco Packet Tracer"
     ],
     projects: [
         "AI Network Intrusion Detection System",
@@ -49,7 +51,7 @@ const saahil = {
         "LearnTube Cybersecurity Essentials"
     ],
     achievement: "Second Runner-Up, CYBER DEBUG @ Cyber Storm 2026",
-    status: "Open to internships & entry-level roles · Bengaluru / Remote",
+    status: "Open to internships · Bengaluru / Remote",
     openTo: ["Cybersecurity Intern", "SOC Analyst", "VAPT Intern"]
 };
 ```
