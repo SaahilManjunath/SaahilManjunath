@@ -114,13 +114,14 @@ const saahil = {
   <img src="https://skillicons.dev/icons?i=linux,kali,vscode,raspberrypi,bash,docker,git,github" alt="Tools" />
 </a>
 <br><br>
+**Security Tools**<br>
 <p>
-  <img src="assets/icons/burp-suite.svg" height="64" alt="Burp Suite" />
-  <img src="assets/icons/wireshark.svg" height="64" alt="Wireshark" />
-  <img src="assets/icons/nmap.svg" height="64" alt="Nmap" />
-  <img src="assets/icons/metasploit.svg" height="64" alt="Metasploit" />
-  <img src="assets/icons/openvas.svg" height="64" alt="OpenVAS" />
-  <img src="assets/icons/cisco-packet-tracer.svg" height="64" alt="Cisco Packet Tracer" />
+  <img src="assets/icons/burp-suite.svg" width="48" height="48" alt="Burp Suite" />
+  <img src="assets/icons/wireshark.svg" width="48" height="48" alt="Wireshark" />
+  <img src="assets/icons/nmap.svg" width="48" height="48" alt="Nmap" />
+  <img src="assets/icons/metasploit.svg" width="48" height="48" alt="Metasploit" />
+  <img src="assets/icons/openvas.svg" width="48" height="48" alt="OpenVAS" />
+  <img src="assets/icons/cisco-packet-tracer.svg" width="48" height="48" alt="Cisco Packet Tracer" />
 </p>
 
 ---
