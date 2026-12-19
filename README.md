@@ -1,49 +1,43 @@
+<!-- Header Banner -->
 <div align="center">
-  <img src="assets/banner.svg" alt="Saahil Manjunath — Cybersecurity · VAPT · SOC" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=7dd3fc&height=300&section=header&text=Saahil%20Manjunath&fontSize=50&desc=4th%20year%20B.Tech%20CSE%20Cybersecurity%20Student&descAlignY=70&descAlign=62&animation=twinkling" alt="Saahil Manjunath Header" width="100%" />
 </div>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/saahil-manjunath/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square" alt="LinkedIn" /></a>
-  <a href="mailto:saahilmanjunath@gmail.com"><img src="https://img.shields.io/badge/Email-Me-334155?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://img.shields.io/badge/Open_to-Internships_from_Jan_2027-0284c7?style=flat-square" alt="Open to internships from January 2027" />
-</p>
+<!-- Typing SVG -->
+<div align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=20&pause=1000&color=7dd3fc&center=true&vCenter=true&width=600&lines=Cybersecurity+%26+Frontend+Developer;AI-Driven+Intrusion+Detection;Network+Reconnaissance+%26+Threat+Analysis;Defensive+Engineering+%26+Web+Security" alt="Typing SVG" />
+  </a>
+</div>
 
-I break web apps in labs so they don't break in production. Final-year cybersecurity student in Bengaluru, graduating 2027 — I spend most of my time on vulnerability assessment, authentication flaws, and detection engineering, and the rest building the tools I wish existed.
+<!-- View and Follower Badges -->
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=SaahilManjunath&color=7dd3fc&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/SaahilManjunath?logo=github&style=for-the-badge&color=7dd3fc&label=FOLLOWERS" alt="Followers" />
+</div>
 
-**Right now**
-- Building **ARGUS** — an insider-threat detection prototype that scores behaviour in context, not isolated events. I own the React dashboards and the explainability views; FastAPI + MongoDB + scikit-learn underneath.
-- Practising deliberately: TryHackMe, PortSwigger Web Security Academy, and CTFs. Second runner-up at **CYBER DEBUG, Cyber Storm 2026**.
-- Looking for a cybersecurity / SOC / VAPT internship starting **January 2027**, Bengaluru or remote.
+<br />
 
-**Before this**
-- **Cybersecurity Intern, ZEN Data** (Jun–Jul 2025) — Wireshark packet analysis, custom SIEM rules that cut false-positive alerts, and hardening workflows against the OWASP Top 10.
-- **President, Mind Blossom Club** — ran a 15-member team and events for 500+ students. I still anchor events when they let me near a mic.
+### Who I Am
 
-## Projects
-
-| Project | What it is | Stack |
-| :--- | :--- | :--- |
-| [**ai-network-ids**](https://github.com/SaahilManjunath/ai-network-ids) | Live packet telemetry + Isolation Forest anomaly detection — flags traffic that doesn't look like baseline, no signatures needed | Python, Scapy, scikit-learn |
-| **ARGUS** | Context-aware insider-threat risk scoring with explainable dashboards (team project, code landing soon) | React, FastAPI, MongoDB |
-| **E-commerce vulnerability assessment** | OTP authentication workflow tested end-to-end; 3 critical logic flaws found, remediation report written | Burp Suite, OWASP Top 10 |
-| **Raspberry Pi attendance system** | Sensor-driven automated attendance, built and debugged on real hardware | Python, GPIO, Linux |
-
-## Toolbox
-
-<p>
-  <img src="https://skillicons.dev/icons?i=py,java,c,cpp,js,html,css,react" height="42" alt="Python, Java, C, C++, JavaScript, HTML, CSS, React" />
-  <img src="https://skillicons.dev/icons?i=linux,kali,bash,vscode,raspberrypi,docker,git" height="42" alt="Linux, Kali, Bash, VS Code, Raspberry Pi, Docker, Git" />
-</p>
-
-Day to day: **Burp Suite** for web testing, **Wireshark** for packet work, **Nmap** for recon, **Metasploit** and **OpenVAS** in the lab, **Cisco Packet Tracer** for network design. SQL when the data needs asking questions.
-
-## Certifications
-
-- HackerRank — Problem Solving (Python)
-- LearnTube — Cybersecurity Essentials
-
----
-
-Off screen: a customised Yamaha RX 135 that gets more attention than my code reviews, badminton in Sahakar Nagar, and Thunder, our golden retriever, who supervises all of it.
-
-*If you're hiring for January 2027 or just want to talk shop about auth flaws and detection — [LinkedIn](https://www.linkedin.com/in/saahil-manjunath/) is the fastest way to reach me.*
+```typescript
+const saahil = {
+    title: "4th Year B.Tech CSE (Cybersecurity) @ Presidency University, Bengaluru",
+    experience: "Cybersecurity Intern @ ZEN Data (Completed July 2026)",
+    stack: {
+        languages: ["Python", "Java", "C", "C++", "SQL", "JavaScript", "HTML", "CSS"],
+        webAndBackend: ["React.js", "Tailwind CSS", "FastAPI", "MongoDB"],
+        securityAndTools: [
+            "Linux (Kali)", "Nmap", "Burp Suite", "Wireshark",
+            "Metasploit", "OpenVAS", "Nessus", "OWASP ZAP", "Cisco Packet Tracer"
+        ]
+    },
+    highlights: [
+        "3rd Prize (2nd Runner-Up) in Capture The Flag (CTF) Competition",
+        "Reduced false-alarm security alerts by 30% via deep-packet telemetry & custom SIEM rules",
+        "Hardened 15+ infrastructure workflows against OWASP Top 10 vulnerabilities",
+        "Co-authored IEEE paper & contributed to ARGUS (submitted to IEEE ICCTM2027)"
+    ],
+    status: "Open to Cybersecurity & Frontend Development roles",
+    openTo: ["Frontend Developer", "SOC / Threat Analyst", "Defensive Security Roles"]
+};
