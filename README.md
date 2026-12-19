@@ -114,14 +114,14 @@ const saahil = {
   <img src="https://skillicons.dev/icons?i=linux,kali,vscode,raspberrypi,bash,docker,git,github" alt="Tools" />
 </a>
 <br><br>
-<div align="center">
-<img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite" />
-<img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark" />
-<img src="https://img.shields.io/badge/Nmap-0E83CD?style=for-the-badge&logo=nmap&logoColor=white" alt="Nmap" />
-<img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white" alt="Metasploit" />
-<img src="https://img.shields.io/badge/OpenVAS-4B8BBE?style=for-the-badge" alt="OpenVAS" />
-<img src="https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco Packet Tracer" />
-</div>
+<p>
+  <img src="assets/icons/burp-suite.svg" height="64" alt="Burp Suite" />
+  <img src="assets/icons/wireshark.svg" height="64" alt="Wireshark" />
+  <img src="assets/icons/nmap.svg" height="64" alt="Nmap" />
+  <img src="assets/icons/metasploit.svg" height="64" alt="Metasploit" />
+  <img src="assets/icons/openvas.svg" height="64" alt="OpenVAS" />
+  <img src="assets/icons/cisco-packet-tracer.svg" height="64" alt="Cisco Packet Tracer" />
+</p>
 
 ---
 
