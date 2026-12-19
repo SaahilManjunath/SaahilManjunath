@@ -3,8 +3,8 @@
 </div>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/saahil-manjunath/"><img src="https://img.shields.io/badge/LinkedIn-Saahil_Manjunath-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:saahilmanjunath@gmail.com"><img src="https://img.shields.io/badge/Email-saahilmanjunath%40gmail.com-334155?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/saahil-manjunath/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square" alt="LinkedIn" /></a>
+  <a href="mailto:saahilmanjunath@gmail.com"><img src="https://img.shields.io/badge/Email-Me-334155?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://img.shields.io/badge/Open_to-Internships_from_Jan_2027-0284c7?style=flat-square" alt="Open to internships from January 2027" />
 </p>
 
@@ -23,10 +23,10 @@ I break web apps in labs so they don't break in production. Final-year cybersecu
 
 | Project | What it is | Stack |
 | :--- | :--- | :--- |
-| [**ai-network-ids**](https://github.com/SaahilManjunath/ai-network-ids) | Live packet telemetry + Isolation Forest anomaly detection — flags traffic that doesn't look like baseline, no signatures needed | Python · Scapy · scikit-learn |
-| **ARGUS** | Context-aware insider-threat risk scoring with explainable dashboards (team project, code landing soon) | React · FastAPI · MongoDB |
-| **E-commerce vulnerability assessment** | OTP authentication workflow tested end-to-end; 3 critical logic flaws found, remediation report written | Burp Suite · OWASP Top 10 |
-| **Raspberry Pi attendance system** | Sensor-driven automated attendance, built and debugged on real hardware | Python · GPIO · Linux |
+| [**ai-network-ids**](https://github.com/SaahilManjunath/ai-network-ids) | Live packet telemetry + Isolation Forest anomaly detection — flags traffic that doesn't look like baseline, no signatures needed | Python, Scapy, scikit-learn |
+| **ARGUS** | Context-aware insider-threat risk scoring with explainable dashboards (team project, code landing soon) | React, FastAPI, MongoDB |
+| **E-commerce vulnerability assessment** | OTP authentication workflow tested end-to-end; 3 critical logic flaws found, remediation report written | Burp Suite, OWASP Top 10 |
+| **Raspberry Pi attendance system** | Sensor-driven automated attendance, built and debugged on real hardware | Python, GPIO, Linux |
 
 ## Toolbox
 
