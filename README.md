@@ -43,6 +43,7 @@ const saahil = {
     ],
     projects: [
         "AI Network Intrusion Detection System",
+        "API Security Fuzzer",
         "ARGUS — Insider Threat Detection (in progress)"
     ],
     experience: "Cybersecurity Intern @ ZEN Data (Jun–Jul 2025)",
@@ -71,7 +72,18 @@ const saahil = {
 | **Description** | Real-time anomaly detection over live packet telemetry — flags traffic that doesn't match baseline behaviour, no signatures needed. |
 | **Links** | [Source Code](https://github.com/SaahilManjunath/ai-network-ids) |
 
-#### 2. ARGUS — Context-Aware Insider Threat Detection
+#### 2. API Security Fuzzer
+<a href="https://github.com/SaahilManjunath/api-security-fuzzer">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=SaahilManjunath&repo=api-security-fuzzer&theme=nord&border_color=7dd3fc" alt="API Fuzzer Pin" />
+</a>
+
+| Layer | Technology |
+| :--- | :--- |
+| **Tech Stack** | Python, Requests, Pytest, GitHub Actions |
+| **Description** | Mutates one thing at a time from a baseline request to surface missing auth, tampered-token acceptance, IDOR, method tampering, and type-confusion crashes — with an allow-list guard so it only runs against authorised targets. |
+| **Links** | [Source Code](https://github.com/SaahilManjunath/api-security-fuzzer) |
+
+#### 3. ARGUS — Context-Aware Insider Threat Detection
 
 | Layer | Technology |
 | :--- | :--- |
@@ -79,7 +91,7 @@ const saahil = {
 | **Description** | Team project scoring insider-threat risk in context instead of isolated events, with explainable risk dashboards. I built the frontend dashboards and visualisations. |
 | **Links** | Source code coming soon |
 
-#### 3. E-Commerce Vulnerability Assessment
+#### 4. E-Commerce Vulnerability Assessment
 
 | Layer | Technology |
 | :--- | :--- |
@@ -87,7 +99,7 @@ const saahil = {
 | **Description** | Assessed an e-commerce OTP authentication workflow, identified 3 critical logical flaws, and produced an executive remediation report on session-hijacking risks. |
 | **Links** | Report not public |
 
-#### 4. Automated Attendance System (Raspberry Pi)
+#### 5. Automated Attendance System (Raspberry Pi)
 
 | Layer | Technology |
 | :--- | :--- |
